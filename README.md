@@ -7,7 +7,7 @@ advance can be added, for those who can deliver one, and then it stays
 sealed even if all three fall.
 
 It is a small library and a command-line tool, written in freestanding C
-on [lightc](https://github.com/OzkrAC/lightc): no C library, no
+on [lightc](https://github.com/lightlib-cc/lightc): no C library, no
 allocation, no other dependency, about 4,000 lines, every primitive
 its own.
 
